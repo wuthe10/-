@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가나디</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 3vh; text-align: center; background: #fff8e7; color: #222;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  }
+  h1 { margin: 0; font-size: 28vw; line-height: 1; font-weight: 900; white-space: nowrap; }
+  p { margin: 0; font-size: 8vw; line-height: 1.2; font-weight: 700; white-space: nowrap; }
+  @media (min-aspect-ratio: 16/10) { h1 { font-size: 42vh; } p { font-size: 13vh; } }
+</style>
+</head>
+<body>
+  <h1>가나디</h1>
+  <p id="date">2027년 1월 1일</p>
+  <script>
+    // 열 때마다 그날 날짜로 바뀝니다
+    const d = new Date();
+    document.getElementById("date").textContent =
+      `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일`;
+  </script>
+</body>
+</html>
